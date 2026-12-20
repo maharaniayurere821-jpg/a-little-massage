@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Message</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="kartu">
+    <span class="badge">for you</span>
+    <h1>A Little Message</h1>
+    <p class="subjudul">Some words just for you.</p>
+
+    <!-- Tahap 1: Input Nama -->
+    <div id="bagian-nama" class="animasi-masuk">
+      <h2>siapa namamu?</h2>
+      <input id="input-nama" type="text" placeholder="ketik namamu...">
+      <button onclick="sapa()">submit</button>
+    
+    </div>
+
+    <!-- Tahap 2: Input Makanan -->
+    <div id="bagian-makanan" style="display: none;">
+      <p id="hasil-sapa" class="kotak-teks"></p>
+      <h2>apa makanan favoritmu?</h2>
+      <input id="input-makanan" type="text" placeholder="ketik makanan favoritmu...">
+      <button onclick="cekMakanan()">submit</button>
+    </div>
+
+    <!-- Tahap 3: Input Nama Panggilan & Pesan Khusus -->
+    <div id="bagian-pesan" style="display: none;">
+      <p id="hasil-makanan" class="kotak-teks"></p>
+      <p>aku punya pesan khusus untukmu!<br>penasaran?, ketik nama panggilanmu!♡</p>
+      <input id="input-panggilan" type="text" placeholder="nama panggilanmu:">
+      <button onclick="cekPesan()">submit</button>
+      <p id="hasil-pesan"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

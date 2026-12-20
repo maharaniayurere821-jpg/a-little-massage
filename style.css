@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: linear-gradient(135deg, #ffd6e0 0%, #c8e7ff 50%, #e2d9ff 100%);
+  color: #2c2c38;
+}
+
+.kartu {
+  width: 100%;
+  max-width: 380px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 32px 24px;
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 18px 36px rgba(93, 84, 164, 0.14);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.badge {
+  display: inline-block;
+  padding: 5px 12px;
+  margin-bottom: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #6c63ff;
+  background: rgba(108, 99, 255, 0.1);
+  border-radius: 999px;
+}
+
+h1 {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #1f1f2b;
+  margin-bottom: 6px;
+}
+
+.subjudul {
+  font-size: 0.9rem;
+  color: #6a6a7d;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #2a2a3a;
+  margin-bottom: 14px;
+}
+
+p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #4f4f63;
+  margin-bottom: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 13px 16px;
+  margin-bottom: 14px;
+  border: 1.5px solid #e0e0ec;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  color: #2c2c38;
+  background: #ffffff;
+  outline: none;
+  text-align: center;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 4px rgba(108, 99, 255, 0.12);
+}
+
+button {
+  width: 100%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #6c63ff 0%, #8e85ff 100%);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(108, 99, 255, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+button:active {
+  transform: scale(0.97);
+  box-shadow: 0 4px 10px rgba(108, 99, 255, 0.2);
+}
+
+.kotak-teks {
+  background: #f6f6fc;
+  padding: 14px 16px;
+  border-radius: 14px;
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: #36364a;
+  border: 1px solid #ececf6;
+}
+
+#hasil-pesan {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 14px;
+  background: #fdf2f8;
+  border: 1px solid #fbcfe8;
+  color: #4a2545;
+  font-weight: 500;
+  line-height: 1.6;
+  white-space: pre-line;
+  display: none;
+}
+
+.animasi-masuk {
+  animation: fadeUp 0.45s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
